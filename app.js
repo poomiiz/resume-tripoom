@@ -42,6 +42,7 @@
     { y: 2022, job: 'clickMotion', id: 'skfflbyNozU', img: 'y2022' },
     { y: 2023, job: 'goExtra', id: 'j2tRb8hwxfY', img: 'y2023' },
     { y: 2024, job: 'goExtra', id: 'g7G_Xs4PSZY', img: 'y2024' },
+    { y: 2025, job: 'goExtra', id: 'NA6eufJHbPY', img: 'y2025' },
     { y: 2026, job: 'goExtra', id: 'OlZ4Sf9OeAw', img: 'y2026' },
     { y: 'Ads', job: 'goExtra', id: 'nIN4jYTmnX4', img: 'ads' }
   ];

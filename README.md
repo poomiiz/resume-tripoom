@@ -19,7 +19,7 @@ Open http://localhost:4173. Do not open `index.html` via `file://` in a previewe
 | `style.css` | All styling. Colors and fonts are CSS variables at the top (`:root`). |
 | `app.js` | Behavior **and data**: jobs, yearly showreels, Nina shorts, brand count, language switch, animations, video popup. |
 | `assets/portrait.jpg` | Hero photo. |
-| `assets/reels/<year>.jpg` | Showreel thumbnails (`y2012`, `y2019`–`y2024`, `y2026`, `ads`). |
+| `assets/reels/<year>.jpg` | Showreel thumbnails (`y2012`, `y2019`–`y2026`, `ads`). |
 | `assets/reels/n_<youtubeId>.jpg` | Nina.digital Shorts thumbnails. |
 | `assets/brands/bNN.jpg/png` | Brand logos, numbered `b01`–`b52`. |
 | `CNAME` | Custom domain (only in the `resume-tripoom` repo). |
